@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naina Jangra | Website Developer in Kaithal, Haryana</title>
+<meta name="description" content="Naina Jangra is a BCA student and website developer in Kaithal, Haryana. Responsive websites, AI chatbots and games for local businesses and schools.">
+<meta name="theme-color" content="#0d0f0d">
+<link rel="canonical" href="https://naina-jangra.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2386e68c'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='%230d0f0d'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Critical CSS - above the fold only */
+:root{--bg:#0d0f0d;--bg2:#141914;--line:#243024;--tx:#e9f0e9;--mut:#96a596;--ac:#86e68c;--ac2:#b8f28f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--tx);font:16px/1.65 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Exo 2',sans-serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+section{padding:88px 6vw;max-width:1180px;margin:auto}
+.eyebrow{color:var(--ac);font-weight:500;margin-bottom:6px}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:14px}
+.lead{color:var(--mut);max-width:60ch;margin-bottom:36px}
+.btn{display:inline-block;background:var(--ac);color:#0b160c;padding:15px 34px;border-radius:12px;box-shadow:0 8px 30px -8px var(--ac);font-weight:600;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn.ghost{box-shadow:none;background:none;color:var(--tx);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.1)}
+header{position:fixed;inset:0 0 auto;z-index:20;background:rgba(13,15,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+nav{max-width:1180px;margin:auto;padding:14px 6vw;display:flex;justify-content:space-between;align-items:center}
+.logo{font:800 1.2rem 'Exo 2';color:var(--tx)}.logo span{color:var(--ac)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{color:var(--tx);font-weight:500;padding-bottom:4px;border-bottom:2px solid transparent}
+#theme{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--tx);cursor:pointer;font-size:1.1rem}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:6px 12px;font-size:1.1rem}
+.hero{max-width:none;padding:90px 0 40px;min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 40%,#0e2651 100%)}
+.hero-bg{position:absolute;right:0;top:74px;bottom:0;width:40%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:22% 100%}
+.hero-txt{position:relative;z-index:2;max-width:58%;padding-left:max(6vw,calc((100vw - 1180px)/2 + 6vw));padding-right:2vw}
+.pill{display:inline-flex;flex-wrap:wrap;gap:6px 0;border:1px solid var(--line);background:rgba(13,15,13,.7);border-radius:99px;padding:10px 6px;margin-bottom:34px;font-family:'Exo 2';font-weight:600}
+.pill span{padding:0 22px}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.9rem);font-weight:800;margin-bottom:26px}
+.shine{background:linear-gradient(100deg,var(--tx) 30%,var(--ac) 50%,var(--tx) 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);margin-bottom:28px;font-size:1.1rem}
+.typed{font:600 clamp(1.05rem,2.4vw,1.4rem) 'Exo 2';margin:-14px 0 28px;color:var(--mut);min-height:1.8em}
+.typed b{color:var(--ac);font-weight:700}
+.cur{display:inline-block;width:2px;height:1.1em;background:var(--ac);margin-left:3px;vertical-align:-3px}
+@media(max-width:820px){
+ #menu{display:block}
+ nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 6vw;gap:14px;border-bottom:1px solid var(--line)}
+ nav ul.open{display:flex}
+ .hero-txt{max-width:100%;padding-right:6vw}
+ .hero-bg{width:100%;opacity:.42;-webkit-mask-image:none;mask-image:none}
+ .hero-bg img{object-position:30% top}
+ section{padding:64px 6vw}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap"></noscript>
+</head>
+<body>
+<header><nav>
+ <a class="logo" href="#home">&lt;/&gt; <span>Naina</span></a>
+ <ul id="links">
+  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#goals">Goals</a></li>
+  <li><a href="#services">Services</a></li><li><a href="#skills">Skills</a></li><li><a href="#journey">Journey</a></li>
+  <li><a href="#projects">Portfolio</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li>
+ </ul>
+ <div class="nr"><button id="theme" aria-label="Toggle theme">🌙</button><button id="menu" aria-label="Open menu">☰</button></div>
+</nav></header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-bg"><img src="/assets/images/hero.webp" alt="Naina Jangra portfolio hero" loading="eager" decoding="async"></div>
+ <div class="hero-txt">
+  <h1>Hi, I'm <span class="shine">Naina Jangra</span></h1>
+  <p class="typed" aria-live="off">I build <b id="ty"></b><i class="cur"></i></p>
+  <div class="pill"><span>AI &amp; Web Developer</span><span>Chatbot Builder</span><span>Digital Marketer</span></div>
+  <div><a class="btn" href="#contact">Let's Talk &nbsp;→</a></div>
+ </div>
+</section>
+
+<section id="about">
+ <p class="eyebrow">About me</p>
+ <h2>Who is <span class="gr">Naina Jangra</span></h2>
+ <h3 class="asub">Web Developer &amp; AI Enthusiast</h3>
+ <div class="atxt">
+  <p>Naina Jangra is a BCA student at MDU University and a website developer from Kaithal, Haryana, India. I focus on web development and AI, and I build responsive websites, AI chatbots and games for local shops, salons and schools.</p>
+  <p>I completed my 10th and 12th from DAV Police Public School, Kaithal (CBSE), scoring 94% in 10th and 90% in 12th (Medical stream). I am currently training in Digital Marketing with AI at Zed-King Institute, Kaithal.</p>
+  <p>Alongside studies, I learned real-world skills: AI tools, coding, digital marketing, SEO, content creation, video editing and social media management. Building real projects for local businesses is how I keep learning.</p>
+  <blockquote>Turning ideas into digital reality.</blockquote>
+ </div>
+ <div class="edu grid">
+  <div class="card"><small>Pursuing</small><h3>BCA</h3><p>MDU University</p></div>
+  <div class="card"><small>Training</small><h3>Digital Marketing with AI</h3><p>Zed-King Institute, Kaithal</p></div>
+  <div class="card"><small>Completed</small><h3>10th and 12th, CBSE</h3><p>DAV Police Public School, Kaithal</p></div>
+ </div>
+</section>
+
+<section id="goals">
+ <p class="eyebrow">My Goals</p>
+ <h2>Building Today, <span class="gr">Creating Tomorrow</span></h2>
+ <p class="lead">My learning and career goals, turning curiosity into real-world results.</p>
+ <div class="grid">
+  <div class="card"><div class="ic">◆</div><h3>Web Development</h3><p>Improve my skills in HTML, CSS, JavaScript and React to build professional websites.</p></div>
+  <div class="card"><div class="ic">✦</div><h3>Artificial Intelligence</h3><p>Explore Generative AI, AI tools, prompt engineering and AI-powered applications.</p></div>
+  <div class="card"><div class="ic">▲</div><h3>Digital Marketing</h3><p>Develop practical skills in SEO, social media marketing and online brand growth.</p></div>
+  <div class="card"><div class="ic">✧</div><h3>Creative Technology</h3><p>Create innovative websites, AI videos, chatbots and interactive games.</p></div>
+  <div class="card"><div class="ic">✺</div><h3>Professional Growth</h3><p>Build real-world projects, improve my technical knowledge and prepare for future career opportunities.</p></div>
+ </div>
+ <p style="margin-top:28px"><a class="btn" href="#contact">Let's talk →</a></p>
+</section>
+
+<section id="services">
+ <p class="eyebrow">What I do</p>
+ <h2>My Services</h2>
+ <p class="lead">Digital solutions that help brands grow, engage and succeed online.</p>
+ <div class="grid">
+  <div class="card"><div class="ic">💻</div><h3>Website Development</h3><p>Responsive websites with HTML, CSS and JavaScript for local businesses.</p></div>
+  <div class="card"><div class="ic">🤖</div><h3>AI Chatbots and Games</h3><p>Chatbots for schools and interactive quiz games.</p></div>
+  <div class="card"><div class="ic">📈</div><h3>Digital Marketing and SEO</h3><p>Social media planning, SEO and online brand growth.</p></div>
+  <div class="card"><div class="ic">✨</div><h3>AI Tools and Prompts</h3><p>Prompt engineering with ChatGPT, Gemini and Claude.</p></div>
+  <div class="card"><div class="ic">🎬</div><h3>Content and Video</h3><p>AI videos, short promos, graphics and creative visuals.</p></div>
+ </div>
+</section>
+
+<section id="certs">
+ <p class="eyebrow">Achievements</p>
+ <h2>Certificates</h2>
+ <div class="grid">
+  <div class="card"><div class="ic">🏅</div><h3>Certificate coming soon</h3><p>Add your first certificate name, issuer and date here.</p></div>
+  <div class="card"><div class="ic">🎓</div><h3>Digital Marketing with AI</h3><p>Training at Zed-King Institute, Kaithal.</p></div>
+ </div>
+</section>
+
+<section id="skills">
+ <p class="eyebrow">What I know</p>
+ <h2>My Capabilities</h2>
+ <div class="sk">
+  <div class="card"><div class="ib"><svg width="64" height="64" viewBox="0 0 128 128" fill="#E44D26"><path d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.486z"/><path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/><path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/></svg></div><h3>Web Development</h3><p>Responsive websites with HTML, CSS and JavaScript for local businesses.</p></div>
+  <div class="card"><div class="ib"><svg width="64" height="64" viewBox="0 0 128 128" fill="#1572B6"><path d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"/><path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"/><path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z"/><path fill="#EBEBEB" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"/></svg></div><h3>Artificial Intelligence</h3><p>Explore Generative AI, AI tools, prompt engineering and AI-powered applications.</p></div>
+  <div class="card"><div class="ib"><svg width="64" height="64" viewBox="0 0 128 128" fill="#F0B44F"><path d="M1.408 1.408h125.184v125.184H1.408z"/><path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355-3.403 2.237 5.093 2.424 6.093 5.402 5.389-3.498 5.391-5.879 11.263-3.032 2.141-1.381-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.498-14.756l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 5.332 17.54 6.545 18.873 11.531 31.76 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.175-2.427-2.059-1.012-3.17-2.451-4.485-4.485-.333-.584-.583-1.036-1.07-1.07l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.655 9.448-7.401 2.666-4.915 2.09-10.864 2.07-17.434.001-10.735.001-21.472.001-32.207z"/><path fill="#0065A9" d="m123.471 13.82-50.45 46.026L15.6 32.013a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.335 5.335 0 0 0-.006 7.888l20.796 16.68 50.45 46.025a7.96 7.96 0 0 0 2.743 1.793c3.482-.267 10.459-.158 10.459 4.22v-.306a8.001 8.001 0 0 0-4.529-7.208l-7.052-6.411a5.333 5.333 0 0 0 6.811-.303l103.971-78.875c3.488-2.646 8.498-.158 8.498 4.22z"/><path fill="#1F9CF0" d="m123.471 126.882-26.374 12.698c3.952 2.956 8 1.861 8-3.314v-3.314c0-4.175-5.048-6.266-8-3.315a8 8 0 0 0 9.098-1.549l7.052-6.411c-3.7-3.3-7.4-.4-11.2-.4-.2-3.9-.1-11.2-.4-11.2-1.8-3.2-3.4-6.7-6.1-8.3 1.6-3.3 3.4-6.7 5.3-10 1.8-3.2 3.9-6.7 6-10.3h-3.7z"/><path fill="#EBEBEB" d="m64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 2.3.1 4.6.2 6.9.2 2.3 0 4.6-.1 6.9-.2-2.2 2.9-4.5 5.7-6.9 8.3zm-18.6-15c-3.8-.5-7.4-1.1-10.8-1.9 1.1-3.3 2.3-6.8 3.8-10.3 1.1 2 2.2 4.1 3.4 6.1 1.1 2 2.2 4.1 3.6 6.1zM64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 1.1-.3 2.2-.4 3.2-.4 2.3 0 4.6-.1 6.9-.2-2.4-2.6-4.7-5.4-6.9-8.3z"/><path d="M107.767 127.126a7.968 7.968 0 0 0 6.35-.244l26.353-12.681a8 8 0 0 0 4.53-7.209V21.009a8 8 0 0 0-4.53-7.209L97.117 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026-50.45-46.025a5.328 5.328 0 0 0-6.807-.302l-7.048 6.411a5.335 5.335 0 0 0-.006 7.888l20.796 16.68 50.45 46.025a8 8 0 0 0 2.743 1.793c-3.534-.893-6.902-2.748-8.877-5.235v-.306a8.001 8.001 0 0 0-4.529-7.208l-7.052-6.411a5.333 5.333 0 0 0-6.811-.303l103.971-78.875c3.488-2.646 8.498-.158 8.498 4.22z"/><path fill="#007ABC" d="M123.471 13.82c3.488 2.646 8.498 1.576 8.498 4.22v-.306c0-4.175-5.048-6.266-8-3.314l-50.45 46.026c-3.488-2.646-8.498-1.576-8.498-4.22v.306c0-4.175-5.048-6.266-8-3.314L1.662 81.387a5.333 5.333 0 0 0-.006 7.888l7.052 6.411a5.333 5.333 0 0 0 6.811-.303l103.971-78.875z"/><path fill="#1F9CF0" d="M97.098 126.882c3.952 2.956 8 1.861 8-3.314v-3.314c0-4.175-5.048-6.266-8-3.314a8 8 0 0 0 9.098-1.549l7.052-6.411c-3.7-3.3-7.4-.4-11.2-.4-.2-3.9-.1-11.2-.4-11.2-1.8-3.2-3.4-6.7-6.1-8.3 1.6-3.3 3.4-6.7 5.3-10 1.8-3.2 3.9-6.7 6-10.3zM26.484 91.806c-.133.3-.605.39-1.035.185-.44-.196-.685-.605-.543-.906.13-.3.605-.395 1.035-.185.44.196.685.605.543.906m2.446 2.729c-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m31.312 3.36c-.33.365-1.036.267-1.552-.23-.527-.487-.674-1.254-.177-1.224-.53-.366-.674-1.254-.177-1.224.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m-53.213-34.8c.31-.31.605-.315 1.232-.28.396.42.47.983.177 1.254-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254z"/><path fill="#007ABC" d="M64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 2.3.1 4.6.2 6.9.2 2.3 0 4.6-.1 6.9-.2-2.2 2.9-4.5 5.7-6.9 8.3z"/><path fill="#1F9CF0" d="M26.484 91.806c-.133.3-.605.39-1.035.185-.44-.196-.685-.605-.543-.906.13-.3.605-.395 1.035-.185.44.196.685.605.543.906m2.446 2.729c-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m31.312 3.36c-.33.365-1.036.267-1.552-.23-.527-.487-.674-1.254-.177-1.224-.53-.366-.674-1.254-.177-1.224.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m-53.213-34.8c.31-.31.605-.315 1.232-.28.396.42.47.983.177 1.254-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254z"/></svg></div><h3>Prompt Engineering</h3><p>AI chatbots and automation for small businesses.</p></div>
+  <div class="card"><div class="ib"><svg width="64" height="64" viewBox="0 0 128 128" fill="#181616"><path fill-rule="evenodd" clip-rule="evenodd" d="M64 5.103c-33.347 0-60.388 27.035-60.388 60.388 0 26.682 17.303 49.317 41.297 57.303 3.017.56 4.125-1.31 4.125-2.905 0-1.44-.056-6.197-.082-11.243-16.8 3.653-20.345-7.125-20.345-7.125-2.747-6.98-6.705-8.836-6.705-8.836-5.48-3.748.413-3.67.413-3.67 6.063.425 9.257 6.223 9.257 6.223 5.386 9.23 14.127 6.562 17.573 5.02.542-3.903 2.107-6.568 3.834-8.076-13.413-1.525-27.514-6.704-27.514-29.843 0-6.593 2.36-11.98 6.223-16.21-.628-1.52-2.692-7.662.584-15.98 0 0 5.07-1.623 16.61 6.19C53.7 35 58.867 34.327 64 34.304c5.13.023 10.297.697 15.127 2.033 11.526-7.819 16.61-6.19 16.61-6.19 3.276 8.318 1.212 14.46.584 15.98 3.863 4.23 6.223 9.617 6.223 16.21 0 22.34-14.101 28.318-27.514 29.843 2.176 1.947 4.146 5.612 4.146 11.435v11.13c0 1.595.106 3.148.413 4.125 23.994-8.02 41.297-30.621 41.297-57.303C124.388 32.138 97.347 5.103 64 5.103z"/><path d="M26.484 91.806c-.133.3-.605.39-1.035.185-.44-.196-.685-.605-.543-.906.13-.3.605-.395 1.035-.185.44.196.685.605.543.906m2.446 2.729c-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m31.312 3.36c-.33.365-1.036.267-1.552-.23-.527-.487-.674-1.254-.177-1.224-.53-.366-.674-1.254-.177-1.224.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m-53.213-34.8c.31-.31.605-.315 1.232-.28.396.42.47.983.177 1.254-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254z"/><path fill="#007ABC" d="M64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 2.3.1 4.6.2 6.9.2 2.3 0 4.6-.1 6.9-.2-2.2 2.9-4.5 5.7-6.9 8.3z"/><path fill="#1F9CF0" d="M26.484 91.806c-.133.3-.605.39-1.035.185-.44-.196-.685-.605-.543-.906.13-.3.605-.395 1.035-.185.44.196.685.605.543.906m2.446 2.729c-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m31.312 3.36c-.33.365-1.036.267-1.552-.23-.527-.487-.674-1.254-.177-1.224-.53-.366-.674-1.254-.177-1.224.298-.267.85-.143 1.232.28.396.42.47.983.177 1.254m-53.213-34.8c.31-.31.605-.315 1.232-.28.396.42.47.983.177 1.254-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254z"/></svg></div><h3>Digital Marketing</h3><p>SEO, social media marketing, and online brand growth.</p></div>
+  <div class="card"><div class="ib"><svg width="64" height="64" viewBox="0 0 128 128" fill="#F0B44F"><path d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.486z"/><path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/><path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/></svg></div><h3>Vibe Coding</h3><p>AI-powered rapid website and app prototyping.</p></div>
+ </div>
+</section>
+
+<section id="myskills">
+ <p class="eyebrow">My skills</p>
+ <h2>Tools &amp; Technologies I Work With</h2>
+ <div class="skimg">
+  <div class="card"><img src="/assets/images/image_0.webp" alt="HTML5" loading="lazy"></div>
+  <div class="card"><img src="/assets/images/image_1.webp" alt="CSS3" loading="lazy"></div>
+  <div class="card"><img src="/assets/images/image_2.webp" alt="JavaScript" loading="lazy"></div>
+  <div class="card"><img src="/assets/images/image_3.webp" alt="React" loading="lazy"></div>
+  <div class="card"><img src="/assets/images/image_4.webp" alt="Node.js" loading="lazy"></div>
+  <div class="card"><img src="/assets/images/image_5.webp" alt="Supabase" loading="lazy"></div>
+  <div class="card"><img src="/assets/images/image_6.webp" alt="AI Tools" loading="lazy"></div>
+  <div class="card"><img src="/assets/images/image_7.webp" alt="Digital Marketing" loading="lazy"></div>
+ </div>
+</section>
+
+<section>
+ <div class="stats">
+  <div class="stat"><b data-n="3">0</b><span>Live projects</span></div>
+  <div class="stat"><b data-n="94" data-s="%">0</b><span>10th, CBSE</span></div>
+  <div class="stat"><b data-n="90" data-s="%">0</b><span>12th, CBSE</span></div>
+ </div>
+</section>
+
+<section id="journey">
+ <p class="eyebrow">My Journey</p>
+ <h2>My Learning Path</h2>
+ <p class="lead">My learning path, one step at a time.</p>
+ <div class="edu grid">
+  <div class="card"><small>Pursuing</small><h3>BCA</h3><p>MDU University</p><p>Focus on web development and AI.</p></div>
+  <div class="card"><small>Training</small><h3>Digital Marketing with AI</h3><p>Zed-King Institute, Kaithal</p><p>Training in AI-powered marketing and content.</p></div>
+  <div class="card"><small>Completed</small><h3>12th, CBSE</h3><p>DAV Police Public School, Kaithal</p><p>Completed senior secondary (Medical stream).</p></div>
+  <div class="card"><small>Completed</small><h3>10th, CBSE</h3><p>DAV Police Public School, Kaithal</p><p>Completed secondary education.</p></div>
+ </div>
+</section>
+
+<section id="projects">
+ <p class="eyebrow">My work</p>
+ <h2>My Projects</h2>
+ <div class="proj">
+  <div class="card"><div class="thumb slider"><img src="/assets/images/projects/proj_0.webp" alt="Project thumbnail" loading="lazy"></div>
+   <span class="tag">Web Development</span><h3>Maa Mansa Devi Glass Works</h3>
+   <p>A business website for a local glass works shop, so customers can see services and contact the owner directly.</p>
+   <div class="chips"><span>Business site</span><span>Responsive</span></div>
+   <a class="btn" href="https://maa-mansa-devi-glass-works.vercel.app" target="_blank" rel="noopener">View Website</a></div></div>
+  <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#b8f28f,#86e68c)">EX<img src="/assets/images/projects/proj_4.webp" alt="Exotic Hair and Beauty Salon website preview" loading="lazy"></div><div class="pb">
+   <span class="tag">Web Development</span><h3>Exotic Hair and Beauty Salon</h3>
+   <p>A clean, responsive salon website showing services, prices and contact details.</p>
+   <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+   <a class="btn" href="https://exotic-salon.vercel.app" target="_blank" rel="noopener">View Website</a></div></div>
+  <div class="card"><div class="thumb" style="background:linear-gradient(135deg,#7df0b4,#2fb37a)">QC<img src="/assets/images/projects/proj_8.webp" alt="Quizzy Class game preview" loading="lazy"></div><div class="pb">
+   <span class="tag">Game Development</span><h3>Quizzy Class</h3>
+   <p>An interactive quiz game that makes learning fun for students.</p>
+   <div class="chips"><span>AI</span><span>Game</span><span>Quiz</span></div>
+   <a class="btn" href="https://crosswordmaster.ai.studio" target="_blank" rel="noopener">View Game</a></div></div>
+  <div class="card"><div class="thumb" style="background:var(--line);color:var(--mut)">+</div><div class="pb">
+   <span class="tag">More coming soon</span><h3>Next project</h3>
+   <p>New websites, chatbots and games are in progress.</p>
+   <a class="btn ghost" href="#contact">Let's Talk</a></div></div>
+ </div>
+</section>
+
+<section id="proof">
+ <p class="eyebrow">Testimonials</p>
+ <h2>Client <span class="gr">Feedback</span></h2>
+ <div class="card" style="max-width:640px;margin:26px auto 0;text-align:center">
+  <div class="ic">💬</div>
+  <h3>Your feedback can be here</h3>
+  <p>Worked with me on a website or project? I would love to hear how it went. Send a line on WhatsApp and it will show up here.</p>
+  <a class="btn" style="margin-top:18px" href="https://wa.me/917082014381?text=Hi%20Naina%2C%20here%20is%20my%20feedback%20about%20your%20work%3A%20" target="_blank" rel="noopener">Share feedback</a>
+ </div>
+</section>
+
+<section id="blog">
+ <p class="eyebrow">From my journey</p>
+ <h2>Blog</h2>
+ <p class="lead">Websites, AI aur digital marketing ke simple tips, Kaithal se.</p>
+ <div class="cats"><button class="cat on" data-c="All">All</button><button class="cat" data-c="AI">AI</button><button class="cat" data-c="Digital Marketing">Digital Marketing</button><button class="cat" data-c="Vibe Coding">Vibe Coding</button><button class="cat" data-c="About Me">About Me</button><button class="cat" data-c="Small Business">Small Business</button></div>
+ <div class="blogs">
+  <a class="card post" data-c="AI" href="/blog/what-is-prompt-engineering-a-simple-guide" target="_blank" rel="noopener"><img src="/assets/images/blog/prompt-engineering.jpg" alt="Prompt engineering blog" loading="lazy"></a>
+  <a class="card post" data-c="Vibe Coding" href="/blog/how-to-make-a-website-without-coding" target="_blank" rel="noopener"><img src="/assets/images/blog/no-code-website.jpg" alt="No code website blog" loading="lazy"></a>
+  <a class="card post" data-c="Digital Marketing" href="/blog/what-is-seo-and-how-does-it-work-a-simple-guide" target="_blank" rel="noopener"><img src="/assets/images/blog/seo.jpg" alt="SEO blog" loading="lazy"></a>
+  <a class="card post" data-c="AI" href="/blog/what-is-chatgpt-and-how-does-it-actually-work" target="_blank" rel="noopener"><img src="/assets/images/blog/chatgpt-ai.jpg" alt="ChatGPT blog" loading="lazy"></a>
+  <a class="card post" data-c="Digital Marketing" href="/blog/what-is-the-youtube-algorithm-and-how-it-works" target="_blank" rel="noopener"><img src="/assets/images/blog/youtube-algorithm.jpg" alt="YouTube algorithm blog" loading="lazy"></a>
+  <a class="card post" data-c="Vibe Coding" href="/blog/how-to-make-your-own-chatbot-with-ai" target="_blank" rel="noopener"><img src="/assets/images/blog/chatbot-code.jpg" alt="Chatbot blog" loading="lazy"></a>
+  <a class="card post" data-c="Digital Marketing" href="/blog/what-is-digital-marketing-a-simple-guide-for-beginners" target="_blank" rel="noopener"><img src="/assets/images/blog/digital-marketing.jpg" alt="Digital marketing blog" loading="lazy"></a>
+  <a class="card post" data-c="Small Business" href="/blog/why-small-businesses-in-kaithal-need-a-website" target="_blank" rel="noopener"><img src="/assets/images/blog/kaithal-shop.jpg" alt="Small business blog" loading="lazy"></a>
+  <a class="card post" data-c="About Me" href="/blog/about-naina-jangra-website-builder-social-media-manager-in-kaithal" target="_blank" rel="noopener"><img src="/assets/images/blog/naina-portrait.webp" alt="About Naina blog" loading="lazy"></a>
+ </div>
+ <div style="text-align:center;margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+  <a class="btn" href="/blog">Saare blogs dekho →</a>
+  <a class="btn ghost" href="/admin">🤖 AI Blog Agent</a>
+ </div>
+</section>
+
+<section class="belief">
+ <p class="eyebrow">My vision</p>
+ <h2>What I Believe</h2>
+ <p>I don't chase trends. I create value.</p>
+ <p>I don't just build websites. I build experiences.</p>
+ <p>I help small businesses show up online.</p>
+ <a class="btn" href="#contact">Let's Connect</a>
+</section>
+
+<section id="faq">
+ <p class="eyebrow">FAQ</p>
+ <h2>Questions, Answered</h2>
+ <details><summary>Who is Naina Jangra?</summary><p>A BCA student at MDU University and website developer from Kaithal, Haryana who builds websites, AI chatbots and games.</p></details>
+ <details><summary>What services do you offer?</summary><p>Website development, AI chatbots and games, digital marketing and SEO, and content creation.</p></details>
+ <details><summary>Where are you based?</summary><p>Kaithal, Haryana, India. I work with clients locally and remotely.</p></details>
+ <details><summary>Which technologies do you know?</summary><p>HTML, CSS, JavaScript, learning React, plus AI tools like ChatGPT, Gemini and Claude.</p></details>
+ <details><summary>Are you available for freelance work?</summary><p>Yes. Message me on WhatsApp or use the contact form below.</p></details>
+ <details><summary>How can I contact you?</summary><p>WhatsApp or call 7082014381, or email nainajangra009@gmail.com.</p></details>
+</section>
+
+<section id="contact">
+ <p class="eyebrow">Contact</p>
+ <h2>Let's Build Something Together</h2>
+ <p class="lead">Need a website, chatbot or social media help? Send a message and I will reply soon.</p>
+ <div class="cgrid">
+  <div class="clist">
+   <a class="card" href="tel:+917082014381"><small>Call</small>7082014381</a>
+   <a class="card" href="https://wa.me/917082014381"><small>WhatsApp</small>7082014381</a>
+   <a class="card" href="mailto:nainajangra009@gmail.com"><small>Email</small>nainajangra009@gmail.com</a>
+   <div class="card"><small>Location</small>Kaithal, Haryana, India</div>
+   <a class="card" href="https://github.com/jangra200806-tech" target="_blank" rel="noopener"><small>GitHub</small>jangra200806-tech</a>
+   <a class="card" href="https://www.linkedin.com/in/nainajangra/" target="_blank" rel="noopener"><small>LinkedIn</small>nainajangra</a>
+   <a class="card" href="https://wa.me/917082014381?text=Hi%20Naina%2C%20I%20have%20a%20quick%20question." target="_blank" rel="noopener"><small>Quick question</small>Ask on WhatsApp</a>
+  </div>
+  <form id="f" novalidate>
+   <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0">
+   <input name="name" placeholder="Your name" required aria-label="Name">
+   <input name="email" type="email" placeholder="Your email" required aria-label="Email">
+   <input name="subject" placeholder="Subject" required aria-label="Subject">
+   <textarea name="msg" placeholder="Your message (at least 10 characters)" required aria-label="Message"></textarea>
+   <div class="fb"><button class="btn" type="submit">Send message</button><button class="btn ghost" type="button" id="wa">Send on WhatsApp</button></div>
+   <div id="fmsg" role="status"></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <p style="max-width:560px;margin:0 auto 14px">Aspiring Web Developer | AI Enthusiast | Digital Creator.</p>
+ <div class="soc">
+  <a href="https://github.com/jangra200806-tech" target="_blank" rel="noopener">GitHub</a>
+  <a href="https://www.linkedin.com/in/nainajangra/" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://www.instagram.com/nainajangra" target="_blank" rel="noopener">Instagram</a>
+  <a href="mailto:nainajangra009@gmail.com">Email</a>
+ </div>
+ <div style="margin-top:10px"><a href="privacy.html">Privacy Policy</a></div>
+ © 2026 Naina Jangra. Made in Kaithal, Haryana.
+</footer>
+
+<a href="https://wa.me/917082014381" class="floating-whatsapp" target="_blank" rel="noopener">📞</a>
+
+<script defer>
+const links=document.getElementById('links');
+document.getElementById('menu').onclick=()=>links.classList.toggle('open');
+links.onclick=e=>{if(e.target.tagName==='A')links.classList.remove('open')};
+const secs=[...document.querySelectorAll('section[id]')],as=[...links.querySelectorAll('a')];
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)as.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0%'}).observe&&secs.forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)as.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+s.id))}),{rootMargin:'-45% 0px -50% 0%'}).observe(s));
+const th=document.getElementById('theme');
+th.onclick=()=>{const l=document.documentElement.dataset.theme==='light';document.documentElement.dataset.theme=l?'':'light';th.textContent=l?'🌙':'☀️'};
+addEventListener('scroll',()=>document.querySelector('header').classList.toggle('sc',scrollY>20),{passive:true});
+(function(){const w=['responsive websites','AI chatbots','fun quiz games','brands that get found online'],el=document.getElementById('ty');if(!el)return;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=w[0];return}
+let i=0,j=0,d=false;(function t(){const x=w[i];el.textContent=x.slice(0,j);if(!d&&j<x.length){j++;return setTimeout(t,70)}
+if(!d){d=true;return setTimeout(t,1400)}if(j>0){j--;return setTimeout(t,35)}d=false;i=(i+1)%w.length;setTimeout(t,300)})()})();
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('section h2,section h1.bh,.eyebrow,.lead').forEach(el=>{el.classList.add('rv');ro.observe(el)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,n=+el.dataset.n,s=el.dataset.s||'';let i=0;const t=setInterval(()=>{i+=Math.max(1,Math.round(n/40));if(i>=n){i=n;clearInterval(t)}el.textContent=i+s},30)}));
+document.querySelectorAll('[data-n]').forEach(el=>io.observe(el));
+const f=document.getElementById('f'),m=document.getElementById('fmsg');
+function data(){const d=new FormData(f);return{n:d.get('name').trim(),e:d.get('email').trim(),s:d.get('subject').trim(),m:d.get('msg').trim()}}
+function ok(d){if(!d.n)return'Please enter your name.';if(!/^\S+@\S+\.\S+$/.test(d.e))return'Please enter a valid email.';if(!d.s)return'Please enter a subject.';if(d.m.length<10)return'Please write a message (at least 10 characters).';return''}
+f.onsubmit=e=>{e.preventDefault();if(f._honey&&f._honey.value)return;const d=data(),er=ok(d);if(er){m.style.color='#ff8f8f';m.textContent=er;return}
+ const sb=f.querySelector('button[type=submit]');m.style.color='';m.textContent='Sending your message...';if(sb)sb.disabled=true;
+ fetch('https://formsubmit.co/ajax/nainajangra009@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:d.n,email:d.e,subject:d.s,message:d.m,_subject:'Portfolio: '+d.s,_captcha:'false',_template:'table'})})
+ .then(r=>{if(!r.ok)throw 0;return r.json()})
+ .then(()=>{m.style.color='';m.textContent='Thank you, '+d.n+'! Your message has been sent. I will reply soon.';f.reset()})
+ .catch(()=>{m.style.color='#ff8f8f';m.textContent='Message could not be sent right now. Please use the WhatsApp button or email nainajangra009@gmail.com.'})
+ .finally(()=>{if(sb)sb.disabled=false})};
+document.getElementById('wa').onclick=()=>{const d=data(),er=ok(d);if(er){m.textContent=er;return}
+ window.open('https://wa.me/917082014381?text='+encodeURIComponent('Hi Naina, I am '+d.n+' ('+d.e+').\n'+d.s+'\n'+d.m),'_blank')};
+(function(){
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const cards=[...document.querySelectorAll('.card')];
+ const io2=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io2.unobserve(el);
+  const sib=[...el.parentElement.children].filter(x=>x.classList.contains('card')||x.classList.contains('post'));
+  const i=Math.max(0,sib.indexOf(el))%6;el.style.setProperty('--d',(i*0.1)+'s');el.classList.remove('pre');el.classList.add('cin');
+  setTimeout(()=>el.classList.remove('cin'),1600+i*100)})},{threshold:.12});
+ cards.forEach(c=>{c.classList.add('pre');io2.observe(c)});
+ document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('.card.pre').forEach(p=>{p.classList.remove('pre')})));
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.min.js"></script>
+<script defer>
+(function(){
+ var box=document.querySelector('#blog .blogs');
+ if(!box||!window.supabase)return;
+ var EM={"AI":"🧠","Vibe Coding":"💻","Digital Marketing":"📈","Small Business":"🏪","About Me":"👩‍💻"};
+ function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+ var COVERS=[[/about naina|naina jangra|portrait|about me/i,"/assets/images/blog/naina-portrait.webp"],[/kaithal|local shop|small business|\bshop\b|business/i,"/assets/images/blog/kaithal-shop.jpg"],[/vibe coding/i,"/assets/images/blog/vibe-coding.jpg"],[/prompt/i,"/assets/images/blog/prompt-engineering.jpg"],[/chatbot|chat bot|\bbot\b/i,"/assets/images/blog/chatbot-code.jpg"],[/youtube|algorithm|video app/i,"/assets/images/blog/youtube-algorithm.jpg"],[/chatgpt|chat gpt|artificial intelligence|\bai\b/i,"/assets/images/blog/chatgpt-ai.jpg"],[/\bseo\b|search engine/i,"/assets/images/blog/seo.jpg"],[/without coding|no-code|no code/i,"/assets/images/blog/no-code-website.jpg"],[/marketing|social media|analytics|digital/i,"/assets/images/blog/digital-marketing.jpg"],[/website|web development|laptop|code/i,"/assets/images/blog/no-code-website.jpg"]];
+ function cover(t){for(var i=0;i<COVERS.length;i++){if(COVERS[i][0].test(t||''))return COVERS[i][1]}return ""}
+ function slugify(x){return String(x||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+ function fmt(p){var d=p.updated_at||p.created_at;if(!d)return '';try{return new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}catch(e){return ''}}
+ function card(p,i){
+  var cat=p.category||'Web Development',title=p.title||'',ex=p.excerpt||'',slug=p.slug||slugify(title);
+  var cov=(p.cover_url&&/^(https?:)?\//.test(p.cover_url))?p.cover_url:cover(title);
+  if(!cov)cov='/assets/images/blog/no-code-website.jpg';
+  var alt=p.cover_alt||title,rt=p.read_time?p.read_time+' min read':'',dt=fmt(p);
+  return '<a class="card post" data-c="'+esc(cat)+'" href="/blog/'+esc(slug)+'"><img src="'+esc(cov)+'" alt="'+esc(alt)+'" loading="lazy"><div class="cb"><span class="tag">'+esc(cat)+'</span><h3>'+esc(title)+'</h3><p>'+esc(ex)+'</p><small>'+esc(dt)+(rt?' · '+esc(rt):'')+'</small></div></a>'
+ }
+ try{
+  var sb=supabase.createClient("https://ffughegviaujhdatcmtt.supabase.co","sb_publishable_hWm_dQCe86QBuUFKOd1WUg_CHOA1oSm");
+  sb.from('blog_posts').select('title,slug,excerpt,category,read_time,created_at,updated_at,cover_url,cover_alt').eq('published',true).eq('status','published').order('created_at',{ascending:false}).limit(9)
+  .then(function(r){if(r.error||!r.data||!r.data.length)return;box.innerHTML=r.data.map(card).join('')})
+  .catch(function(){});
+ }catch(e){}
+})();
+fetch('assets/Naina-Jangra-CV.pdf',{method:'HEAD'}).then(function(r){var c=document.getElementById('cv');if(r.ok&&c){c.hidden=false;c.style.display=''}}).catch(function(){});
+</script>
+<style>
+.floating-whatsapp {
+  position: fixed;
+  bottom: 30px;
+  right: 20px;
+  z-index: 1000;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+.floating-whatsapp:hover {
+  transform: scale(1.1);
+  background-color: #128c7e;
+}
+</style>
+</body>
+</html>

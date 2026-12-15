@@ -1,0 +1,35 @@
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/*.zip
+*.bak
+.env*
+
+# Python (blogger-agent)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+!blogger-agent/.env.example
+blogger-agent/blogs.json
+blogger-agent/client_secret.json
