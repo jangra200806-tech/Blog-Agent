@@ -1,1 +1,1 @@
-{"run_key": "2026-12-24-evening", "slot": "evening", "mode": "draft", "status": "failed", "stage": "context", "error": "Missing Google credential(s): GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN", "recorded_at": "2026-12-24T16:19:03+05:30"}
+{"run_key": "2026-12-25-morning", "slot": "morning", "mode": "draft", "status": "failed", "stage": "context", "error": "Missing Google credential(s): GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN", "recorded_at": "2026-12-25T00:35:26+05:30"}
